@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{%load static%}
+{% block title %}Login{% endblock %}
+{% block content %}
+    <div class="card">
+        <h2 class="login-card">Log In</h2>
+        <form class="login-form" method="post">
+            {% csrf_token %}
+            {{ form }}
+            <button type="submit" class="login-btn">Log In</button>
+        </form>
+        <a class="have-acc" href="/signup">Don't have an account?</a>
+    </div>
+{% endblock %}
